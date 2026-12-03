@@ -1,0 +1,130 @@
+.container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.header {
+    width: 100%;
+    height: 90px;
+    background-color: #2563eb;
+    color: #fff;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header-container {
+    padding: 0 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main {
+    width: 100%;
+    height: auto;
+    padding: 20px 0;
+}
+
+/* Dashboard */
+
+.dashboard {
+    flex: 5;
+    height: auto;
+    padding: 20px 30px;
+    display: flex;    
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dashboard-item {
+    flex: 1;
+    height: 80px;
+    background-color: #fff;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border: 1px solid #ccc;
+}
+
+.dashboard-item h3 {
+    color: #2563eb;
+}
+
+/* Form, Search e Tickets */
+
+.form,
+.search,
+.tickets {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form,
+.tickets {
+    padding: 10px 30px;
+}
+
+.search {
+    padding: 10px 30px 0 30px;
+}
+
+/* Tickets */
+
+.tickets-item {
+    flex: 2;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff;
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+
+.tickets-item  h3 {
+    color: #2563eb;
+}
+
+.tickets-action {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.tickets-action-btn-delete {
+    background-color: #FF0000;
+}
+
+.tickets-action-btn-delete:hover {
+    background-color: #d44343;
+}
+
+@media (max-width: 992px) {
+    .header {        
+        height: 120px;
+    }
+
+    .header-container {
+        gap: 5px;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    .tickets-item {
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+    }
+}

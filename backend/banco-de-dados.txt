@@ -1,0 +1,23 @@
+
+CREATE DATABASE ticket_manager;
+
+USE ticket_manager;
+
+CREATE TABLE tickets (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    title VARCHAR(200) NOT NULL,
+    description TEXT,
+    requester VARCHAR(100),   
+    category VARCHAR(100) NOT NULL,
+    priority VARCHAR(100) NOT NULL,
+    status ENUM('ABERTO', 'EM_ANDAMENTO', 'AGUARDANDO', 'CONCLUIDO')
+        DEFAULT 'ABERTO',
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+        ON UPDATE CURRENT_TIMESTAMP
+);
+
+INSERT INTO tickets (title, description, requester, category, priority)
+VALUES ('Computador com defeito', 'Não liga', 'abc12345', 'Hardware', 'Alta');
+
+SELECT * FROM tickets;

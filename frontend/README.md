@@ -95,7 +95,7 @@ O `TicketsContext.jsx` centraliza o estado e disponibiliza as operações:
 
 ## Serviços
 
-O arquivo `TicketsService.js` centraliza as chamadas à API, separando a comunicação com o backend da lógica dos componentes React.
+O arquivo `TicketService.js` centraliza as chamadas à API, separando a comunicação com o backend da lógica dos componentes React.
 
 ## Componentes
 
